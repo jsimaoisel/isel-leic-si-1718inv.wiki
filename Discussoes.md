@@ -29,7 +29,7 @@ Substituir "disponível" pela turma e número do grupo, ex: LI51D/G33.
 * 19h-20h: LI51N/G02
 * 20h-21h: LI51N/G14
 * 21h-22h: LI51D/G08
-* 22h-23h: disponível
+* 22h-23h: LI51N/G09
 
 ## Terça, 6/Fev
 * 10h-11h: LI51N/G17
